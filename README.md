@@ -1,7 +1,7 @@
 # Buy Anti-Static Poly Tubing Rolls in Brea | Bluerose-Packaging
 
 Buy anti-static poly tubing rolls in Brea from a trusted wholesale supplier. Ideal for electronics packaging with bulk availability and reliable protection.
-Reliable protection for sensitive electronic components starts with the right packaging. This README outlines our **anti-static poly tubing rolls** solutions available for businesses in Brea looking for dependable, wholesale-grade materials.
+Reliable protection for sensitive electronic components starts with the right packaging. 
 
 ---
 
